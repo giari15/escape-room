@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Escape Room - Asilo Abbandonato</title>
+    <style>
+        body { font-family: Arial, sans-serif; background-color: #222; color: #fff; padding: 20px; text-align: center; }
+        .container { max-width: 600px; margin: 0 auto; background: #333; padding: 20px; border-radius: 8px; box-shadow: 0 4px 10px rgba(0,0,0,0.5); }
+        .puzzle { background-color: #2a2a2a; padding: 20px; border-radius: 6px; margin: 20px 0; text-align: left; border-left: 4px solid #28a745; }
+        .puzzle img { max-width: 100%; height: auto; display: block; margin: 15px auto 0 auto; border-radius: 4px; }
+        input[type="text"] { padding: 10px; font-size: 16px; border-radius: 4px; border: none; margin-top: 10px; text-align: center; width: 200px; }
+        button { padding: 10px 20px; font-size: 16px; background-color: #28a745; color: white; border: none; border-radius: 4px; cursor: pointer; margin: 10px 5px 0 5px; }
+        button:hover:not(:disabled) { background-color: #218838; }
+        button:disabled { background-color: #555; color: #aaa; cursor: not-allowed; }
+        #messaggio { margin-top: 15px; font-weight: bold; font-size: 18px; min-height: 24px; }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1>Escape Room: Fuga dall'Asilo</h1>
+        <p>Risolvi l'enigma nascosto nella stanza, trova la combinazione corretta e inserisci il codice per sbloccare la porta d'uscita!</p>
+
+        <div class="puzzle">
+            <h2>L'Indovinello dei Colori</h2>
+            <p>Ti trovi in un asilo da ormai 3 giorni. Il corridoio davanti a te è diviso in 4 sezioni colorate in questo preciso ordine: <strong>arancione, marrone, giallo e verde</strong>.</p>
+            <p>In alto sul soffitto noti 6 numeri colorati scarabocchiati: <code>3 blu, 6 verde, 1 arancione, 5 giallo, 2 rosso, 4 marrone</code>.</p>
+            <p>Per la stanza ci sono 6 quadrati colorati con delle parole: <em>albero (marrone), alida (blu), abbassa (rosa), parsec (verde), spiaggia (giallo), hotel (arancione)</em>.</p>
+            <img src="indizio.jpg" alt="Mappa degli indizi del corridoio">
+        </div>
+
+        <p>Inserisci il codice di quattro caratteri:</p>
+        <input type="text" id="codice" maxlength="4" placeholder="Lettere o numeri...">
+        <br>
+        
+        <button id="verificaBtn">Inserisci codice</button>
+        <button id="successivo" disabled>Vai alla pagina successiva</button>
+
+        <div id="messaggio"></div>
+    </div>
+
+    <!-- Collegamento al file JavaScript esterno -->
+    <script src="script.js"></script>
+</body>
+</html>
